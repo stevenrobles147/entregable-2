@@ -1,0 +1,43 @@
+body{
+    background-color: black;
+    padding: 0%;
+}
+
+
+.cont1{
+    background-color: lightblue;
+    color: white;
+    padding: 1rem;
+}
+
+#title{
+color: blue;
+}
+
+#sub{
+    color: green;
+}
+
+.cont2{
+    background-color: lightgreen;
+    color: white;
+}
+
+h3{
+    color: purple;
+}
+
+table{
+    background-color: lightgoldenrodyellow;
+    margin: auto;
+}
+
+.cont4{
+    background-color: rgb(183, 183, 183);
+    padding: 1rem;
+}
+
+form{
+    background-color: rgb(212, 212, 212);
+    margin: 1rem;
+}
